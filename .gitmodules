@@ -5,4 +5,4 @@
 [submodule "annsearchR"]
 	path = annsearchR
 	url = https://github.com/bixverse/annsearchR
-	branch = *release
+	branch = v0.3.0
