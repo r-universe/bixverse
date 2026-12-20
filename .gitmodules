@@ -6,3 +6,7 @@
 	path = annsearchR
 	url = https://github.com/bixverse/annsearchR
 	branch = v0.4.0
+[submodule "genewalkR"]
+	path = genewalkR
+	url = https://github.com/bixverse/genewalkR
+	branch = *release
