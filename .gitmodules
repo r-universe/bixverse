@@ -9,4 +9,4 @@
 [submodule "genewalkR"]
 	path = genewalkR
 	url = https://github.com/bixverse/genewalkR
-	branch = *release
+	branch = v0.2.4
