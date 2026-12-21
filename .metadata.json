@@ -6,5 +6,9 @@
   {
     "package": "genewalkR",
     "releasetag": true
+  },
+  {
+    "package": "manifoldsR",
+    "releasetag": true
   }
 ]

@@ -10,3 +10,7 @@
 	path = genewalkR
 	url = https://github.com/bixverse/genewalkR
 	branch = v0.2.4
+[submodule "manifoldsR"]
+	path = manifoldsR
+	url = https://github.com/bixverse/manifoldsR
+	branch = *release
