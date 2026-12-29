@@ -1,5 +1,9 @@
 [
   {
+    "package": "bixverse",
+    "releasetag": true
+  },
+  {
     "package": "annsearchR",
     "releasetag": true
   },
