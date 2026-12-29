@@ -25,4 +25,4 @@
 [submodule "manifoldsR"]
 	path = manifoldsR
 	url = https://github.com/bixverse/manifoldsR
-	branch = v0.8.0
+	branch = v0.9.0
