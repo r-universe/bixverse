@@ -9,7 +9,7 @@
 [submodule "bixverse"]
 	path = bixverse
 	url = https://github.com/bixverse/bixverse
-	branch = *release
+	branch = v0.11.0
 [submodule "devforge"]
 	path = devforge
 	url = https://github.com/bixverse/devforge
