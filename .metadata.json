@@ -10,5 +10,9 @@
   {
     "package": "manifoldsR",
     "releasetag": true
+  },
+  {
+    "package": "devforge",
+    "releasetag": true
   }
 ]
