@@ -4,6 +4,10 @@
     "releasetag": true
   },
   {
+    "package": "bixverse.gpu",
+    "releasetag": true
+  },
+  {
     "package": "annsearchR",
     "releasetag": true
   },
