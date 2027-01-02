@@ -17,7 +17,7 @@
 [submodule "bixverse.plots"]
 	path = bixverse.plots
 	url = https://github.com/bixverse/bixverse.plots
-	branch = *release
+	branch = v0.5.0
 [submodule "devforge"]
 	path = devforge
 	url = https://github.com/bixverse/devforge
