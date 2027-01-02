@@ -14,6 +14,10 @@
 	path = bixverse.gpu
 	url = https://github.com/bixverse/bixverse.gpu
 	branch = v0.9.0
+[submodule "bixverse.plots"]
+	path = bixverse.plots
+	url = https://github.com/bixverse/bixverse.plots
+	branch = *release
 [submodule "devforge"]
 	path = devforge
 	url = https://github.com/bixverse/devforge
